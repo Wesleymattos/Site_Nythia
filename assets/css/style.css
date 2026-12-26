@@ -234,3 +234,89 @@ h1 em, h2 em { color: var(--green); }
         object-position: center 20%;
     }
 }
+
+/* HERO - IMAGEM PANORÂMICA */
+
+.hero-full {
+    min-height: 88vh;
+    width: 100%;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    background-image: url("../images/nythia-principal.png");
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 29, 19, 0.94) 0%,
+        rgba(8, 29, 19, 0.78) 40%,
+        rgba(8, 29, 19, 0.15) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 70px);
+    color: #fff;
+}
+
+.hero-content h1 em {
+    color: #d9b66e;
+}
+
+.hero-content .eyebrow {
+    color: #d9b66e;
+}
+
+.hero-content .hero-text {
+    color: #eee9dc;
+    font-size: 16px;
+}
+
+.hero-content .hero-note {
+    color: #d9d9c9;
+}
+
+/* CELULAR */
+
+@media (max-width: 760px) {
+
+    .hero-full {
+        min-height: 85vh;
+        padding: 50px 7%;
+
+        background-position: 57% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            0deg,
+            rgba(8, 29, 19, 0.96),
+            rgba(8, 29, 19, 0.35)
+        );
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+}
