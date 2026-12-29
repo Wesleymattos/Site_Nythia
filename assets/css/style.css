@@ -960,3 +960,37 @@ h2 em {
         font-size: 43px;
     }
 }
+
+/* ========================================
+   ASSINATURA DO DESENVOLVEDOR
+======================================== */
+
+.developer-credit {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #c5cdbf;
+    font-size: 11px;
+
+    transition: color 0.3s ease;
+}
+
+.developer-credit strong {
+    color: var(--gold-light);
+    font-weight: 600;
+}
+
+.developer-credit span {
+    color: var(--gold);
+    font-size: 15px;
+    margin-left: 3px;
+}
+
+.developer-credit:hover {
+    color: white;
+}
+
+.developer-credit:hover strong {
+    color: white;
+}
